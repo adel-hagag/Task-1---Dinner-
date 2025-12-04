@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/main.css">
+    <title>What's For Dinner</title>
+</head>
+<body>
+    
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+        <div class="d-flex align-items-center">
+            <div class="icon d-flex align-items-center justify-content-center shadow">
+                <i class="fa-solid fa-utensils"></i>
+            </div>
+            <div class="title ms-3 mt-3">
+                <h3 >What's For Dinner</h3>
+                <p >Your daily meal inspiration</p>
+            </div>
+        </div>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">
+            <i class="fa-solid fa-bookmark"></i></a>
+        </li>
+
+        <li class="nav-item ms-3">
+          <a class="nav-link" href="#">
+            <i class="fa-solid fa-clock-rotate-left"></i>
+          </a>
+        </li>
+
+        <li class="nav-item ms-3">
+          <a class="nav-link" href="#">
+            <i class="fa-solid fa-gear"></i>
+          </a>
+        </li>
+
+         <li class="nav-item ms-3">
+          <a class="nav-link" href="#">
+          <div>
+            <img src="images/avatar-4.jpg" class="img-fluid " alt="person">
+          </div>
+          </a>
+        </li>
+
+      </ul>
+     
+    </div>
+  </div>
+</nav>
+
+
+<!-- --------------------------------------------section------------------------------------ -->
+
+<section id="sec"  style="background-color: #FFF8EC;">
+
+    <div class="container  p-4">
+        <div class="row ">
+
+            <div class="col-lg-5 shadow px-0">
+                <div class="position-relative image-container">
+                    <img src="" id="recipe-img" class="img-fluid  rounded-start-4" alt="">
+                    <span class="px-3 py-2 badg" ><i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                    <span id="rating" ></span> <span id="review" class="only"></span></span>
+
+                    <div class="over d-flex gap-5 px-2 py-3 justify-content-center align-items-center ">
+                        <div class="one text-center me-5">
+                            <i class="fa-solid fa-clock main-color"></i>
+                            <p>Prep Time</p>
+                            <p class="min" id="time1" ></p>
+                        </div>
+
+                          <div class="one text-center me-5">
+                            <i class="fa-solid fa-fire-burner" style="color: #e11414;"></i>
+                            <p>Cook Time</p>
+                            <p class="min" id="time2" ></p>
+                        </div>
+
+                          <div class="one text-center ">
+                          <i class="fa-solid fa-users" style="color: #0d56d3;"></i>
+                            <p>Prep Time</p>
+                            <p class="min" id="persons" ></p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-lg-7 shadow bg-white p-4 rounded-end-4">
+
+                <div class="mb-3">
+                    <span class="bg-success-subtle badge text-success px-3 py-1 rounded-4" id="level"></span>
+                    <span class="bg-primary-subtle badge text-primary ms-2 px-3 py-1 rounded-4" id="type" ></span>
+                </div>
+
+        <div class="d-flex justify-content-between">
+                    <h2 class="fw-bold" id="head" ></h2>
+
+                <div class="icon-side d-flex me-3 ">
+                    <div class="icon1 d-flex justify-content-center align-items-center me-2">
+                        <i class="fa-solid fa-bookmark main-color"></i></a>
+                    </div>
+                    <div class="icon1 d-flex justify-content-center align-items-center">
+                        <i class="fa-solid fa-share-nodes main-color"></i>
+                    </div>
+                </div>
+        </div>
+
+        <p class="paragraf" id="desc" ></p>
+
+        <div id="extended-message" class="alert alert-warning py-1 d-none mt-3"></div>
+
+
+        <ul class="nav nav-tabs ms-3" id="myTab" role="tablist">
+
+  <li class="nav-item" role="presentation">
+    <button class="nav-link active" id="Ingredients-tab" data-bs-toggle="tab" data-bs-target="#Ingredients-tab-pane"
+     type="button" role="tab" aria-controls="Ingredients-tab-pane" aria-selected="true">
+     <i class="fa-solid fa-list-check  me-2"></i>Ingredients</button>
+  </li>
+
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="Instructions-tab" data-bs-toggle="tab" data-bs-target="#Instructions-tab-pane"
+     type="button" role="tab" aria-controls="Instructions-tab-pane" aria-selected="false">
+    <i class="fa-solid fa-book-open  me-2"></i>Instructions</button>
+  </li>
+
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="Nutrition-tab" data-bs-toggle="tab" data-bs-target="#Nutrition-tab-pane"
+     type="button" role="tab" aria-controls="Nutrition-tab-pane" aria-selected="false">
+    <i class="fa-solid fa-chart-pie me-2"></i>Nutrition</button>
+  </li>
+
+  <li class="nav-item" role="presentation">
+     <button class="nav-link" id="Chef-tab" data-bs-toggle="tab" data-bs-target="#Chef-tab-pane"
+     type="button" role="tab" aria-controls="Chef-tab-pane" aria-selected="false">
+     <i class="fa-solid fa-lightbulb me-2"></i>Chef`s Tips</button>
+  </li>
+
+</ul>
+
+<div class="tab-content" id="myTabContent">
+
+ 
+
+  <ul style="background-color: #FFFAEB;" class="tab-pane list-unstyled fade show mt-5 active p-4 rounded-3" id="Ingredients-tab-pane"
+   role="tabpanel" aria-labelledby="Ingredients-tab" tabindex="0">
+
+   
+
+  </ul>
+
+  
+
+  <ul class="tab-pane fade instruct list-unstyled" id="Instructions-tab-pane" role="tabpanel" aria-labelledby="Instructions-tab" tabindex="1">
+
+  </ul>
+
+  <div class="tab-pane fade nut  gap-2" id="Nutrition-tab-pane" role="tabpanel" aria-labelledby="Nutrition-tab" tabindex="2">
+<div class="row g-3" id="row" >
+
+  
+</div>
+  </div>
+
+  <div class="tab-pane chef  mt-5 fade" id="Chef-tab-pane" role="tabpanel" aria-labelledby="Chef-tab" tabindex="3">
+
+    <ul  class="d-flex rounded-3 p-3 mb-3  list-unstyled">
+      
+    </ul>
+    
+    <ul  class="d-flex rounded-3 p-3 mb-3 list-unstyled ">
+
+   
+      
+    </ul>
+
+    <ul  class="d-flex list-unstyled rounded-3 p-3 mb-3">
+    
+  
+    </ul>
+
+    <ul  class="d-flex list-unstyled rounded-3 p-3 ">
+     
+    
+    </ul>
+   
+  </div>
+  
+</div>
+
+
+
+        <button id="changeRecipeBtn" class="btn btn1 ms-3 mt-3 shadow mb-2 rounded-3 text-white px-4 py-2"><i class="fa-solid fa-rotate me-2"></i>Try Another Recipe</button>
+
+
+
+
+
+
+
+
+
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
